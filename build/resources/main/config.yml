@@ -1,0 +1,6 @@
+debat_time: 300
+vote_time: 60
+team_lives: 10
+base_protection_radius: 100
+sacrifice_approval_ratio: 0.25
+sacrifice_daily_limit: 3

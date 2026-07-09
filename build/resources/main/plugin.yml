@@ -1,0 +1,19 @@
+name: ToneriaSMP
+version: '1.0.0'
+main: fr.toneria.Main
+api-version: '1.21'
+authors: [ ToneriaDev ]
+
+commands:
+  toneria:
+    description: Commande principale Toneria S4
+    usage: /toneria <...>
+    permission: toneria.player
+
+permissions:
+  toneria.admin:
+    description: Commandes administrateur
+    default: op
+  toneria.player:
+    description: Commandes joueur
+    default: true
